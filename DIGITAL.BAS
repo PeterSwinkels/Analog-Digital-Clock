@@ -77,7 +77,7 @@ SUB DrawColon (x, y, Size, ColorV, Angled)
    DRAW "BM" + STR$(x) + "," + STR$(y + Size)
    DRAW "S" + STR$(Size) + "TA" + STR$(Angle)
    DRAW "BU1 F1 G1 H1 E1 BD1 P" + STR$(ColorV) + "," + STR$(ColorV)
-   DRAW "BD" + STR$(CINT(Size / 2))
+   DRAW "BD8"
    DRAW "BU1 F1 G1 H1 E1 BD1 P" + STR$(ColorV) + "," + STR$(ColorV)
 END SUB
 
